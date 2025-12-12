@@ -1,0 +1,49 @@
+.h-scroller{
+	display: flex;
+	gap: 1rem;
+	overflow-x: auto;
+	padding: 1rem;
+	scroll-snap-type: x mandatory;
+}
+
+.card{
+	flex: 0 0 80%;
+	max-width: 1000px;
+	background: #fff;
+	border-radius: 8px;
+	padding: 0.5rem;
+	box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+	scroll-snap-align: start;
+	display: flex;
+	flex-direction: column;
+}
+
+.image-slot{
+	background: #eee;
+	border-radius: 6px;
+	overflow: hidden;
+}
+
+.image-slot img{
+	width: 100%;
+	height: auto;
+	display: block;
+	object-fit: cover;
+	aspect-ratio: 2560/1600;
+}
+
+.link-slot{
+	padding: 0.75rem 0;
+	text-align: center;
+}
+
+.link-slot a{
+	color: #0066cc;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 1.25rem;
+}
+
+@media (max-width:800px){
+	.card{ flex: 0 0 90%; }
+}

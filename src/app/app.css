@@ -1,0 +1,49 @@
+:host {
+	display: block;
+	box-sizing: border-box;
+}
+
+.top-nav {
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+	padding: 0.75rem 1rem;
+	background: linear-gradient(90deg,#ff6b6b,#9b5cff);
+	color: white;
+	border: none;
+	width: 100%;
+	margin: 0;
+	box-sizing: border-box;
+	border-radius: 50px;
+	justify-content: space-between;
+}
+
+.nav-links {
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+}
+
+.nav-text {
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+.top-nav a {
+	color: white;
+	text-decoration: none;
+	font-weight: 600;
+	padding: 0.4rem 0.6rem;
+	border-radius: 50px;
+	background: rgba(255,255,255,0.06);
+	border: none;
+	font-size: 1.25rem;
+}
+
+.top-nav a.active {
+	background: rgba(255,255,255,0.16);
+}
+
+.app-container {
+	padding: 1rem;
+}
